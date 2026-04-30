@@ -1,0 +1,17 @@
+**/build/
+.vscode/
+**/data/
+install/
+**/log/
+
+.idea/
+*.user
+*.log
+*.cache
+*.o
+*.obj
+*.pdb
+.DS_Store
+.venv
+**/__pycache__/
+**/.pytest_cache/

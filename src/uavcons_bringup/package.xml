@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>uavcons_bringup</name>
+  <version>0.0.0</version>
+  <description>Launch and configuration package for the UAVCONS PX4 swarm SITL stack.</description>
+  <maintainer email="trung.do853@hcmut.edu.vn">ttd</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>uavcons_sim</exec_depend>
+  <exec_depend>uavcons_px4_bridge</exec_depend>
+  <exec_depend>uavcons_mission_planner</exec_depend>
+  <exec_depend>uavcons_swarm_agent</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
